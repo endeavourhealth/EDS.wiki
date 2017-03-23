@@ -224,6 +224,13 @@ transform
 connecting to the postgres DB from a GUI client in the host 
 http://www.bentedder.com/use-pgadmin-access-postgres-database-within-vagrant-box/
 
+# Packaging with Vagrant
+sudo apt-get clean
+sudo dd if=/dev/zero of=/EMPTY bs=1M
+sudo rm -f /EMPTY
+cat /dev/null > ~/.bash_history && history -c && exit
+vagrant package --output <box name>
+
 # things to have checked and harmonised with the production env
 config of tomcat
 permissions in /opt/tomcat

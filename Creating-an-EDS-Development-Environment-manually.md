@@ -220,6 +220,9 @@ transform
 
 `\i /vagrant/src/database/sql/config/sftpreader_config.sql`
 
+# Other
+connecting to the postgres DB from a GUI client in the host 
+http://www.bentedder.com/use-pgadmin-access-postgres-database-within-vagrant-box/
 
 # things to have checked and harmonised with the production env
 config of tomcat

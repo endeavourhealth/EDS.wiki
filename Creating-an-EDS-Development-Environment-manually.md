@@ -1,4 +1,6 @@
-This guide lists the steps involved in setting up a virtual-machine-based development environment for Endeavour Data Services. This script was used to create the initial Vagrant box image
+**If you just want an EDS development environment and don't need to go through the pain of building it, then may we suggest you use our [EDS Vagrant box](https://github.com/endeavourhealth/EDS/wiki/Setting-up-an-EDS-Development-Test-Environment-using-Vagrant) instead**
+
+This guide lists the steps involved in setting up a virtual-machine-based development environment for Endeavour Data Services. This script was used to create the initial Vagrant box image.
 
 Once we have a reproducible build then this list will be used to create an automated provisioning system with Chef, Puppet, Ansible or some such. We may also experiment with Docker Compose to reduce the number of steps involved and standardise the setup of each component.
 

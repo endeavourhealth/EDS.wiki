@@ -8,9 +8,9 @@ Full instructions for all platforms are here: https://www.vagrantup.com/docs/ins
 
 `cd EDS` (or Windows equivalent: `dir EDS`)
 
-`vagrant init`
-
 `vagrant up`
+
+Vagrant will now do all the work... It will create a virtual machine from and Ubuntu 16.04 (xenial) base box, and then uses the information in the Vagrantfile to set up port forwarding, shared drives, networking, and then Docker-Compose to provision all the required dependencies. Note that Docker and Docker-Compose are installed only to the virtual machine guest (inside Vagrant) so there's no requirement for you to install Docker locally.
 
 Navigate to http://localhost:8080 in your local machine's browser, and the EDS login page should be there.
 
